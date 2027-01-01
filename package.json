@@ -1,0 +1,26 @@
+{
+  "name": "@inno-mart/oauth-electron",
+  "version": "0.1.0",
+  "description": "Sign in with Inno-ID for Electron",
+  "license": "MIT",
+  "repository": "github:Inno-Mart/oauth-electron",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "electron": ">=28"
+  }
+}
